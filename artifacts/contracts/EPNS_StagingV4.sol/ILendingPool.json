@@ -1,7 +1,7 @@
 {
   "_format": "hh-sol-artifact-1",
   "contractName": "ILendingPool",
-  "sourceName": "contracts/EPNSCoreV1.sol",
+  "sourceName": "contracts/EPNS_StagingV4.sol",
   "abi": [
     {
       "inputs": [],

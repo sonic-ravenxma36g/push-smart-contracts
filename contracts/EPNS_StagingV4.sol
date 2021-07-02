@@ -16,7 +16,7 @@ interface ILendingPoolAddressesProvider {
 
 interface ILendingPool {
     function addressesProvider() external view returns (address);
-
+    
     function deposit(address _reserve, uint256 _amount, uint16 _referralCode) external payable;
 
     function redeemUnderlying(address _reserve, address _user, uint256 _amount) external;
@@ -49,7 +49,7 @@ interface ILendingPool {
 
 interface IEPNSCore {}
 
-contract EPNSCoreV1 is Initializable, ReentrancyGuard  {
+contract EPNSStagingV4 is Initializable, ReentrancyGuard  {
     using SafeMath for uint;
     using SafeERC20 for IERC20;
 
