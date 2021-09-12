@@ -53,8 +53,8 @@ async function setupAllContracts() {
   // const epns = await deployContract("EPNS", [], "EPNS");
   // deployedContracts.push(epns)
 
-  const EPNSCore = await deployContract("EPNSCore", [], "EPNSCore");
-  deployedContracts.push(EPNSCore)
+  const EPNSCoreV1 = await deployContract("EPNSCoreV1", [], "EPNSCoreV1");
+  deployedContracts.push(EPNSCoreV1)
 
   // const timelock = await deployContract("Timelock", [adminSigner.address, delay], "Timelock"); // governor and a guardian,
   // deployedContracts.push(timelock)
@@ -80,7 +80,7 @@ async function setupAllContracts() {
   // await timelock.functions.executeTransaction(timelock.address, '0', 'setPendingAdmin(address)', data, (eta + 1));
 
   const EPNSCoreProxy = await deployContract("EPNSCoreProxy", [
-    EPNSCore.address,
+    EPNSCoreV1.address,
     adminSigner.address,
     PUSH,
     WETH_ADDRESS,
